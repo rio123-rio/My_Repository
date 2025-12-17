@@ -14,7 +14,7 @@ public static void main(String[] args) {
 	driver.manage().window().maximize();
 	
 	//Enter valid username in username field
-	WebElement username = driver.findElement(By.name("username"));
+	WebElement username = driver.findElement(By.xpath("//*[@id='loginForm']/div[1]/div[1]/div/label/input"));
 	username.sendKeys("saib@1284");
 	
 	//Enter Valid Password in password field
